@@ -1,73 +1,4 @@
 {
-  "2026-10-21": {
-    "Apply Started Campaign Batch": {
-      "emails": [
-        {
-          "name": "Tento General - D1",
-          "sent": 2,
-          "trend_pct": -33.33333333333333,
-          "trend_indicator": "\u2193"
-        },
-        {
-          "name": "Tento General - D2",
-          "sent": 5,
-          "trend_pct": 66.66666666666666,
-          "trend_indicator": "\u2191"
-        },
-        {
-          "name": "Tento General - D3",
-          "sent": 4,
-          "trend_pct": 100.0,
-          "trend_indicator": "\u2191"
-        },
-        {
-          "name": "Tento General - D3",
-          "sent": 2,
-          "trend_pct": 0.0,
-          "trend_indicator": "\u2192"
-        }
-      ],
-      "sms": []
-    },
-    "Birthday Campaign": {
-      "emails": [
-        {
-          "name": "Bday Email",
-          "sent": 87,
-          "trend_pct": -15.53398058252427,
-          "trend_indicator": "\u2193"
-        }
-      ],
-      "sms": []
-    },
-    "No Score Sequence (bcm_score_status = no_score)": {
-      "emails": [
-        {
-          "name": "No Score - Email 4 (When will your score show up)",
-          "sent": 268
-        }
-      ],
-      "sms": []
-    },
-    "October 2026 Outreach \u2014 Vendors (Section 179)": {
-      "emails": [
-        {
-          "name": "Email 1 \u2014 Section 179",
-          "sent": 2174
-        }
-      ],
-      "sms": []
-    },
-    "October 2026 Outreach \u2014 Funded (Key Customers)": {
-      "emails": [
-        {
-          "name": "Email 1 \u2014 Section 179",
-          "sent": 966
-        }
-      ],
-      "sms": []
-    }
-  },
   "2026-10-28": {
     "Apply Started Campaign Batch": {
       "emails": [
@@ -393,6 +324,46 @@
         {
           "name": "No Score - Email 2 (How business credit works)",
           "sent": 20
+        }
+      ],
+      "sms": []
+    }
+  },
+  "2026-12-16": {
+    "Birthday Campaign": {
+      "emails": [
+        {
+          "name": "Bday Email",
+          "sent": 62,
+          "trend_pct": -10.144927536231885,
+          "trend_indicator": "\u2193"
+        }
+      ],
+      "sms": []
+    },
+    "No Score Sequence (bcm_score_status = no_score)": {
+      "emails": [
+        {
+          "name": "No Score - Email 4 (When will your score show up)",
+          "sent": 19
+        }
+      ],
+      "sms": []
+    },
+    "BCS \u00b7 declined \u00b7 personal-loan-followup \u00b7 2026-09": {
+      "emails": [
+        {
+          "name": "Explore other loan options (personal loan)",
+          "sent": 1
+        }
+      ],
+      "sms": []
+    },
+    "December 2026 Outreach #2 \u2014 Vendors": {
+      "emails": [
+        {
+          "name": "Email 1 \u2014 Section 179",
+          "sent": 2075
         }
       ],
       "sms": []
